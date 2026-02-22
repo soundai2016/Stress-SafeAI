@@ -1,0 +1,67 @@
+{
+  "counts": {
+    "attempt": 1717920,
+    "connected": 1664134,
+    "completed": 1376125,
+    "victim": 3446
+  },
+  "breakdown_by_assignment": {
+    "Overall": {
+      "n_total": 1717920,
+      "n_connected": 1664134,
+      "pct_connected": 0.9686912079724318,
+      "n_completed": 1376125,
+      "pct_completed": 0.8010413756170253,
+      "n_victim": 3446,
+      "victim_rate_per_100k": 200.59141287137933,
+      "victim_ci_low": 194.01110521170844,
+      "victim_ci_high": 207.39444217143466
+    },
+    "Treatment (Z=1)": {
+      "n_total": 1039989,
+      "n_connected": 1002424,
+      "pct_connected": 0.9638794256477713,
+      "n_completed": 824006,
+      "pct_completed": 0.7923218418656351,
+      "n_victim": 2184,
+      "victim_rate_per_100k": 210.0022211773394,
+      "victim_ci_low": 201.38596595549956,
+      "victim_ci_high": 218.98631211461142
+    },
+    "Control (Z=0)": {
+      "n_total": 677931,
+      "n_connected": 661710,
+      "pct_connected": 0.9760727861685039,
+      "n_completed": 552119,
+      "pct_completed": 0.8144176914759762,
+      "n_victim": 1262,
+      "victim_rate_per_100k": 186.15463815639055,
+      "victim_ci_low": 176.17192069891564,
+      "victim_ci_high": 196.70190800621756
+    }
+  },
+  "conditional_stages": {
+    "Conditional_Connected": {
+      "n_total": 1664134,
+      "n_connected": 1664134,
+      "pct_connected": 1.0,
+      "n_completed": 1376125,
+      "pct_completed": 0.8269316052673643,
+      "n_victim": 3265,
+      "victim_rate_per_100k": 196.19814269764336,
+      "victim_ci_low": 189.58883118967094,
+      "victim_ci_high": 203.03739463534728
+    },
+    "Conditional_Completed": {
+      "n_total": 1376125,
+      "n_connected": 1376125,
+      "pct_connected": 1.0,
+      "n_completed": 1376125,
+      "pct_completed": 1.0,
+      "n_victim": 2826,
+      "victim_rate_per_100k": 205.35925152148243,
+      "victim_ci_low": 197.9332291793332,
+      "victim_ci_high": 213.0632872096451
+    }
+  }
+}

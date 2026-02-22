@@ -1,0 +1,43 @@
+{
+  "N_simulation": 10000,
+  "strata_details": [
+    {
+      "stress_group": "Low",
+      "n_observed": 566986,
+      "compliance_rate": 0.7682870476519702,
+      "late_per_100k": -1326.91107569135,
+      "protective_prob": 0.013269110756913501,
+      "score_prevented_per_call": 0.010194485928396073
+    },
+    {
+      "stress_group": "Mid",
+      "n_observed": 566968,
+      "compliance_rate": 0.8164975801103413,
+      "late_per_100k": -427.5055602943816,
+      "protective_prob": 0.004275055602943816,
+      "score_prevented_per_call": 0.003490572554640782
+    },
+    {
+      "stress_group": "High",
+      "n_observed": 583966,
+      "compliance_rate": 0.8178369973594353,
+      "late_per_100k": -1457.1671175721722,
+      "protective_prob": 0.014571671175721721,
+      "score_prevented_per_call": 0.011917251800861284
+    }
+  ],
+  "results": [
+    {
+      "strategy": "Random",
+      "prevented_per_10k": 85.67595466551941
+    },
+    {
+      "strategy": "Stress Only",
+      "prevented_per_10k": 119.17251800861284
+    },
+    {
+      "strategy": "Optimal (AI Allocation)",
+      "prevented_per_10k": 119.17251800861284
+    }
+  ]
+}

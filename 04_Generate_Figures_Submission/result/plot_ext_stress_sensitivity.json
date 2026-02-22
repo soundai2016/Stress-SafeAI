@@ -1,0 +1,92 @@
+{
+  "variants": [
+    {
+      "stress_groups": [
+        "Low",
+        "Mid",
+        "High"
+      ],
+      "late_per_100k": [
+        -752.9226791691884,
+        -1086.3483622830906,
+        -1307.5846200536828
+      ],
+      "ci_low": [
+        -2029.847866120388,
+        -2234.037195773963,
+        -2139.4414224395696
+      ],
+      "ci_high": [
+        524.0025077820113,
+        61.340471207781775,
+        -475.727817667796
+      ],
+      "first_stage": [
+        -0.019904996687312913,
+        -0.020824220970595192,
+        -0.026556781195008226
+      ],
+      "variant_key": "zsum",
+      "variant_label": "Z-score sum (temp + pollution + crowding)"
+    },
+    {
+      "stress_groups": [
+        "Low",
+        "Mid",
+        "High"
+      ],
+      "late_per_100k": [
+        -2194.454189418979,
+        -937.2202149732644,
+        -367.69949919526294
+      ],
+      "ci_low": [
+        -3503.8214421672483,
+        -2038.893823036958,
+        -1323.6279792287175
+      ],
+      "ci_high": [
+        -885.0869366707095,
+        164.45339309042913,
+        588.2289808381918
+      ],
+      "first_stage": [
+        -0.018875771671139737,
+        -0.022870903395091048,
+        -0.022422187106521912
+      ],
+      "variant_key": "pca1",
+      "variant_label": "PCA(1) of standardized stressors"
+    },
+    {
+      "stress_groups": [
+        "Low",
+        "Mid",
+        "High"
+      ],
+      "late_per_100k": [
+        -756.9604995259917,
+        -1189.2041853147932,
+        -1399.8679620961973
+      ],
+      "ci_low": [
+        -1787.3962190665043,
+        -2509.1762799378857,
+        -2326.57078497623
+      ],
+      "ci_high": [
+        273.4752200145208,
+        130.7679093082993,
+        -473.1651392161648
+      ],
+      "first_stage": [
+        -0.025984575450783653,
+        -0.018216265652887167,
+        -0.02204248284435024
+      ],
+      "variant_key": "demeaned_zsum",
+      "variant_label": "Month de-meaned z-score sum"
+    }
+  ],
+  "note": "Sensitivity of stress-dependent LATE to alternative composite-index definitions. All variants use terciles (Low/Mid/High) defined on the variant score."
+}
