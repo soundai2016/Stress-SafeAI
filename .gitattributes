@@ -1,1 +1,2 @@
 *.json filter=lfs diff=lfs merge=lfs -text
+04_Generate_Figures_Submission/result/plot_behavioral_responsiveness.json filter=lfs diff=lfs merge=lfs -text
